@@ -25,7 +25,7 @@ about:
 
 :::{#hero-heading}
 
-I am a fifth year PhD student in the Statistics Department at UC Berkeley, advised by [Christian Borgs](http://christianborgs.com/) and [Jennifer Chayes](http://jenniferchayes.com/).
+I am postdoc in Statistics and Data Science at Yale hosted by [Johan Ugander](https://jugander.github.io). Previously, I did my PhD in the Statistics Department at UC Berkeley, advised by [Christian Borgs](http://christianborgs.com/) and [Jennifer Chayes](http://jenniferchayes.com/).
 
 I am broadly interested in using probability theory and statistics to understand the behavior of complex systems in computer science, economics, and public health. My work spans both theory and applications, with recent interests including networks, social behavior, and epidemiological models.
 
@@ -34,5 +34,5 @@ Before coming to Berkeley I received my undergraduate degree from Harvard, where
 My research is supported in part by the NSF GRFP.
 
 
-Email: krhuang at berkeley dot edu
+Email: karissa dot huang at yale dot edu
 :::
