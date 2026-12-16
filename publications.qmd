@@ -6,6 +6,8 @@ description-meta: "Information, pdfs, and social metrics of papers"
 title-block-banner: false
 css: custom.css
 ---
+- [Surrogate methods for parameter inference in transmission dynamic models](https://www.medrxiv.org/content/10.64898/2026.09.23.26363802v1.full.pdf)<br>
+  Philip C. Lee, Karissa Huang, Sara Y. Tartof, Isabel Rodriguez-Barraquer, Nicola F. Müller, Alejandro Schuler, Joseph A. Lewnard (2026+). *Submitted*
 
 - [Auditing the auditors: Does community-based moderation get it right?](https://arxiv.org/abs/2603.18053)<br>
   Yeganeh Alimohammadi\*, Karissa Huang\*, Christian Borgs, Jennifer Chayes (2026+). *Submitted*
