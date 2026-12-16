@@ -25,7 +25,7 @@ about:
 
 :::{#hero-heading}
 
-I am postdoc in Statistics and Data Science at Yale hosted by [Johan Ugander](https://jugander.github.io). Previously, I did my PhD in the Statistics Department at UC Berkeley, advised by [Christian Borgs](http://christianborgs.com/) and [Jennifer Chayes](http://jenniferchayes.com/).
+I am currently a postdoc in Statistics and Data Science at Yale hosted by [Johan Ugander](https://jugander.github.io). Previously, I did my PhD in the Statistics Department at UC Berkeley, advised by [Christian Borgs](http://christianborgs.com/) and [Jennifer Chayes](http://jenniferchayes.com/).
 
 I am broadly interested in using probability theory and statistics to understand the behavior of complex systems in computer science, economics, and public health. My work spans both theory and applications, with recent interests including networks, social behavior, and epidemiological models.
 
