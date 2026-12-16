@@ -13,7 +13,7 @@ css: custom.css
   Yeganeh Alimohammadi\*, Karissa Huang\*, Christian Borgs, Jennifer Chayes (2026+). *Submitted*
 
 - [Travel bans vs. social distancing: A mathematical analysis](https://arxiv.org/abs/2510.08895)<br>
-  Christian Borgs, Karissa Huang, Geng Zhao (2025+). *PNAS-Nexus*
+  Christian Borgs, Karissa Huang, Geng Zhao (PNAS Nexus)
 
 - [Detecting weighted hidden cliques.](https://arxiv.org/abs/2506.21543)<br>
   Urmisha Chatterjee, Karissa Huang, Ritabrata Karmakar, Vinay Kumar, Gabor Lugosi, Nandan Malhotra (2025)
